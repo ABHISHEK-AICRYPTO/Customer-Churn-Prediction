@@ -1,76 +1,124 @@
-# Customer Churn Prediction
+# 📊 Customer Churn Prediction
 
-## Project Overview
-This project predicts whether a telecom customer is likely to leave the company (churn) using Machine Learning.
+A Machine Learning web application that predicts whether a telecom customer is likely to leave the company (Churn) or continue using its services (Stay).
 
-The application is built using Python, Scikit-learn and Streamlit.
+The project uses **Logistic Regression** to predict customer churn and provides churn probability, visualizations, and business recommendations through an interactive Streamlit dashboard.
 
-## Machine Learning Algorithm
-- Logistic Regression
-- StandardScaler
-- One-Hot Encoding
+## 🚀 Live Demo
 
-## Dataset
-IBM Telco Customer Churn Dataset
+👉 [Click here to try Customer Churn Prediction](https://customer-churn-prediction-i6iuibzqom4mca9b5bqyj2.streamlit.app/)
 
-- Total Records: 7043
-- Original Features: 19
-- Encoded Features: 30
+## 🎯 Project Objectives
 
-## Project Features
-- Customer information input form
-- Categorical data encoding
-- Feature scaling
-- Customer churn prediction
-- Churn probability
-- Stay probability
-- Interactive Streamlit application
+- Predict whether a customer is likely to churn.
+- Calculate churn and stay probabilities.
+- Identify customers who may need attention.
+- Provide business recommendations to help reduce customer churn.
 
-## Technologies Used
+## ✨ Features
+
+- Interactive customer information form.
+- Customer churn prediction using Machine Learning.
+- Churn and stay probability percentages.
+- Customer churn risk classification (Low, Medium, High).
+- Business recommendations based on churn risk.
+- Interactive pie chart and bar chart.
+- Customer data processing and visualization.
+
+## 🛠️ Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Scikit-learn
+- Logistic Regression
 - Streamlit
+- Plotly
 - Joblib
 
-## Project Structure
+## 📂 Dataset
 
-```text
-Customer-Churn-Prediction/
-├── app.py
-├── churn_model.pkl
-├── churn_scaler.pkl
-├── model_columns.pkl
-├── category_levels.pkl
-├── requirements.txt
-└── README.md
+**IBM Telco Customer Churn Dataset**
+
+- Total Records: 7,043
+- Original Columns: 21
+- Target Variable: Churn
+- Target Classes: Yes and No
+
+The dataset contains customer information such as tenure, contract type, internet service, payment method, monthly charges, and total charges.
+
+## ⚙️ Machine Learning Workflow
+
+1. Data Loading
+2. Data Cleaning and Preprocessing
+3. Exploratory Data Analysis
+4. Categorical Feature Encoding
+5. Train-Test Split
+6. Feature Scaling using StandardScaler
+7. Model Training using Logistic Regression
+8. Model Evaluation
+9. Model Saving using Joblib
+10. Streamlit Web Application Deployment
+
+## 📈 Model Performance
+
+The project uses a balanced Logistic Regression model.
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 74.73% |
+| Churn Recall | 82% |
+| ROC-AUC | 0.8619 |
+
+**Confusion Matrix:**
+
+| | Predicted No | Predicted Yes |
+|---|---:|---:|
+| Actual No | 746 | 290 |
+| Actual Yes | 66 | 307 |
+
+## 📁 Project Files
+
+- `app.py` – Streamlit web application
+- `churn_model.pkl` – Trained Machine Learning model
+- `churn_scaler.pkl` – StandardScaler object
+- `model_columns.pkl` – Encoded feature columns
+- `category_levels.pkl` – Categorical feature levels
+- `requirements.txt` – Project dependencies
+- `README.md` – Project documentation
+
+## 💻 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ABHISHEK-AICRYPTO/Customer-Churn-Prediction.git
 ```
 
-## How to Run the Project
+Navigate to the project folder:
 
-1. Clone the repository.
-2. Install the required libraries:
+```bash
+cd Customer-Churn-Prediction
+```
+
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Run the Streamlit application:
+Run the application:
 
 ```bash
 streamlit run app.py
 ```
 
-4. Open the local URL displayed in the terminal.
+## 👨‍💻 Author
 
-## Model Performance
+**Abhishek Kamalwal**
 
-The Logistic Regression model was trained using balanced class weights.
+BCA – Artificial Intelligence & Data Science
 
-- Accuracy: Approximately 74.73%
-- Churn Recall: Approximately 82%
-- ROC-AUC: Approximately 0.862
+---
 
-## Author
-ABHISHEK KAMALWAL
+⭐ If you find this project useful, consider giving it a star!
