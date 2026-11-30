@@ -80,6 +80,7 @@ The project uses a balanced Logistic Regression model.
 ## 📁 Project Files
 
 - `app.py` – Streamlit web application
+- `Customer_Churn_Prediction.ipynb` – Jupyter Notebook for data analysis, preprocessing, model training and evaluation
 - `churn_model.pkl` – Trained Machine Learning model
 - `churn_scaler.pkl` – StandardScaler object
 - `model_columns.pkl` – Encoded feature columns
